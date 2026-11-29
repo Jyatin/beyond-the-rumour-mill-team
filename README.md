@@ -13,7 +13,7 @@
 Turn scattered placement experiences into structured, searchable, and actionable career intelligence.
 
 <p>
-  <a href="https://beyond-the-rumour-mill-main-mws322y1b-jyatin1.vercel.app">
+  <a href="https://beyond-the-rumour-mill-main-jyatin1.vercel.app/">
     <img src="https://img.shields.io/badge/🚀_Live_Application-Visit_Platform-111827?style=for-the-badge" alt="Visit live application" />
   </a>
 </p>
